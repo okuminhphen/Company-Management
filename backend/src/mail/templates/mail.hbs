@@ -1,0 +1,20 @@
+<html>
+  <head>
+    <meta charset='UTF-8' />
+    <title>Account Information</title>
+  </head>
+  <body>
+    <h2>Welcome {{full_name}}!</h2>
+    <p>Your account has been successfully created with the following details:</p>
+    <ul>
+      <li><strong>Email:</strong> {{email}}</li>
+      <li><strong>Role:</strong> {{role}}</li>
+      <li><strong>Company ID:</strong> {{company_id}}</li>
+      <li><strong>Status:</strong>
+        {{#if status}}Active{{else}}Inactive{{/if}}</li>
+      <li><strong>Date of Birth:</strong> {{dob}}</li>
+    </ul>
+    <p>Please keep this email for your records.</p>
+    <p>Thank you for joining us!</p>
+  </body>
+</html>
